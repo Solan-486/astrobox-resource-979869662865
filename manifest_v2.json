@@ -33,45 +33,47 @@
   ],
   "downloads": {
     "xmrw6": {
-      "version": "26.12.31",
+      "version": "26.12.255",
       "file_name": "downloads/AresVirus-redmi_watch6-activation-v26.12.31.bin",
-      "versionCode": 1707039
+      "versionCode": 1707263
     },
     "xmb10": {
-      "version": "26.12.31",
+      "version": "26.12.255",
       "file_name": "downloads/AresVirus-band10-activation-v26.12.31.bin",
-      "versionCode": 1707039
+      "versionCode": 1707263
     },
     "xmb10nfc": {
-      "version": "26.12.31",
+      "version": "26.12.255",
       "file_name": "downloads/AresVirus-band10-activation-v26.12.31.bin",
-      "versionCode": 1707039
+      "versionCode": 1707263
     },
     "xmb10p": {
-      "version": "26.12.31",
+      "version": "26.12.255",
       "file_name": "downloads/AresVirus-band10pro-activation-v26.12.31.bin",
-      "versionCode": 1707039
+      "versionCode": 1707263
     },
     "xmb11": {
-      "version": "26.12.31",
+      "version": "26.12.255",
       "file_name": "downloads/AresVirus-band11-activation-v26.12.31.bin",
-      "versionCode": 1707039
+      "versionCode": 1707263
     },
     "xmb11nfc": {
-      "version": "26.12.31",
+      "version": "26.12.255",
       "file_name": "downloads/AresVirus-band11-activation-v26.12.31.bin",
-      "versionCode": 1707039
+      "versionCode": 1707263
     },
     "xmb9": {
-      "version": "26.12.31",
+      "version": "26.12.255",
       "file_name": "downloads/AresVirus-band9-activation-v26.12.31.bin",
-      "versionCode": 1707039
+      "versionCode": 1707263
     },
     "xmb9p": {
-      "version": "26.12.31",
+      "version": "26.12.255",
       "file_name": "downloads/AresVirus-band9pro-activation-v26.12.31.bin",
-      "versionCode": 1707039
+      "versionCode": 1707263
     }
   },
-  "ext": {}
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
 }
